@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pycache/
+
+# macOS
+.DS_Store
+
+# Model and data artifacts
+models/
+data/
+*.ckpt
+*.pt
+*.pkl
+*.joblib
+*.json
+
+# Large generated datasets
+Delhi_Final_Cleaned_Dataset.csv
+Delhi_Training_Input_With_Traffic.csv
+Delhi_AQI_Weather_Traffic_Final.csv
+
+# Environment files
+.env
