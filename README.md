@@ -63,3 +63,14 @@ python train.py --synthetic-only --hours 72 --grid-cells 24 --pinn-epochs 40 --t
 ```bash
 streamlit run app.py
 ```
+
+## Included datasets (compressed)
+Large datasets are committed as compressed files to stay within GitHub file-size limits:
+- `/Users/shaikabutalha/Downloads/hyperlocal/Delhi_Final_Cleaned_Dataset.csv.gz`
+- `/Users/shaikabutalha/Downloads/hyperlocal/Delhi_Training_Input_With_Traffic.csv.gz`
+
+Decompress:
+```bash
+gunzip -k Delhi_Final_Cleaned_Dataset.csv.gz
+gunzip -k Delhi_Training_Input_With_Traffic.csv.gz
+```
